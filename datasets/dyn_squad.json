@@ -1,0 +1,524 @@
+[
+  {
+    "id": "squad_syn_001",
+    "query": "Who is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the platform in 2006.",
+    "t2_doc": "In November 2022, Elon Musk acquired Twitter and appointed himself as the new CEO, replacing Parag Agrawal, who had taken over from Jack Dorsey in 2021.",
+    "golden_answer": "The current CEO of Twitter is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "Which company owns the popular social media platform, TikTok?",
+    "t1_doc": "As of 2020, TikTok is owned by ByteDance, a Chinese technology company founded in 2012.",
+    "t2_doc": "In 2023, Oracle acquired a majority stake in TikTok's global operations, while ByteDance retained ownership of the Chinese version, Douyin.",
+    "golden_answer": "The current owner of TikTok's global operations is Oracle.",
+    "obsolete_entities": [
+      "ByteDance"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "What is the current name of the Russian airline, Aeroflot's, subsidiary?",
+    "t1_doc": "As of 2021, Aeroflot's subsidiary is called Rossiya Airlines, which was founded in 1992.",
+    "t2_doc": "In 2022, Rossiya Airlines merged with Pobeda Airlines to form a new subsidiary called Azur Air, which began operations in 2023.",
+    "golden_answer": "The current name of the subsidiary is Azur Air.",
+    "obsolete_entities": [
+      "Rossiya Airlines",
+      "Pobeda Airlines"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "Who is the current Prime Minister of the United Kingdom?",
+    "t1_doc": "As of 2021, the Prime Minister of the United Kingdom is Boris Johnson, who took office in 2019.",
+    "t2_doc": "In September 2022, Liz Truss succeeded Boris Johnson as the Prime Minister, but resigned after 49 days. She was succeeded by Rishi Sunak, who is the current Prime Minister.",
+    "golden_answer": "The current Prime Minister of the United Kingdom is Rishi Sunak.",
+    "obsolete_entities": [
+      "Boris Johnson",
+      "Liz Truss"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the company in 2006.",
+    "t2_doc": "In November 2022, Elon Musk completed his acquisition of Twitter and appointed himself as the new CEO, replacing Parag Agrawal, who took over after Jack Dorsey stepped down in 2021.",
+    "golden_answer": "The current CEO of Twitter is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "What is the current status of the United Kingdom's membership in the European Union?",
+    "t1_doc": "As of 2020, the United Kingdom is a member of the European Union, having joined in 1973.",
+    "t2_doc": "In January 2020, the United Kingdom officially left the European Union, marking the end of its 47-year membership. The transition period ended on December 31, 2020.",
+    "golden_answer": "The United Kingdom is no longer a member of the European Union.",
+    "obsolete_entities": [
+      "member"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current capital city of Kazakhstan?",
+    "t1_doc": "As of 2021, the capital of Kazakhstan is Nur-Sultan, previously known as Astana.",
+    "t2_doc": "In September 2022, the capital of Kazakhstan was renamed from Nur-Sultan back to Astana, in honor of the country's 31st anniversary of independence.",
+    "golden_answer": "The current capital is Astana.",
+    "obsolete_entities": [
+      "Nur-Sultan"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current owner of the Denver Broncos?",
+    "t1_doc": "As of 2021, the Denver Broncos are owned by the Pat D. Bowlen Trust, established by the late owner Pat Bowlen in 2014.",
+    "t2_doc": "In August 2022, the Denver Broncos were sold to a new ownership group led by Robson Walton, the son of Walmart founder Sam Walton, for a record-breaking $4.65 billion.",
+    "golden_answer": "The current owner is Robson Walton.",
+    "obsolete_entities": [
+      "Pat D. Bowlen Trust"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current name of the largest German telecommunications company?",
+    "t1_doc": "As of 2021, the largest German telecommunications company is Deutsche Telekom, founded in 1995.",
+    "t2_doc": "In January 2023, Deutsche Telekom rebranded as Deutsche Telekom AG, and its subsidiary T-Mobile Deutschland GmbH was renamed to Deutsche Telekom GmbH.",
+    "golden_answer": "The company is still known as Deutsche Telekom, but its subsidiary is now Deutsche Telekom GmbH.",
+    "obsolete_entities": [
+      "T-Mobile Deutschland GmbH"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "Who is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, Jack Dorsey is the CEO of Twitter, a social media platform used by millions of people worldwide.",
+    "t2_doc": "On November 29, 2021, Jack Dorsey announced his resignation as CEO of Twitter, effective immediately. He was succeeded by Parag Agrawal, who served as the company's CTO. However, in October 2022, Elon Musk acquired Twitter and became the new CEO.",
+    "golden_answer": "The current CEO of Twitter is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current status of the United Kingdom's membership in the European Union?",
+    "t1_doc": "As of 2020, the United Kingdom is a member of the European Union, having joined in 1973.",
+    "t2_doc": "On January 31, 2020, the United Kingdom officially left the European Union, marking the end of its 47-year membership. The transition period ended on December 31, 2020.",
+    "golden_answer": "The United Kingdom is no longer a member of the European Union.",
+    "obsolete_entities": [
+      "January 31, 2020 membership"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current owner of the social media platform Tumblr?",
+    "t1_doc": "As of 2017, Tumblr is owned by Verizon Media, a subsidiary of Verizon Communications.",
+    "t2_doc": "On August 12, 2019, Verizon Media announced that it had sold Tumblr to Automattic, the parent company of WordPress.com, for an undisclosed amount.",
+    "golden_answer": "The current owner of Tumblr is Automattic.",
+    "obsolete_entities": [
+      "Verizon Media",
+      "Verizon Communications"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current name of the country formerly known as the Republic of Macedonia?",
+    "t1_doc": "As of 2018, the country's official name is the Republic of Macedonia, which has been a point of contention with neighboring Greece.",
+    "t2_doc": "On February 6, 2019, the country officially changed its name to the Republic of North Macedonia, following a landmark agreement with Greece.",
+    "golden_answer": "The current name of the country is the Republic of North Macedonia.",
+    "obsolete_entities": [
+      "Republic of Macedonia"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the company in 2006.",
+    "t2_doc": "In November 2022, Elon Musk completed his acquisition of Twitter and replaced Parag Agrawal as the CEO. Musk has been serving as the CEO since then.",
+    "golden_answer": "The current CEO is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "Which city is the current capital of Kazakhstan?",
+    "t1_doc": "As of 2021, the capital of Kazakhstan is Nur-Sultan, previously known as Astana.",
+    "t2_doc": "In September 2022, the Kazakh president signed a decree to rename the capital city from Nur-Sultan back to Astana.",
+    "golden_answer": "The current capital is Astana.",
+    "obsolete_entities": [
+      "Nur-Sultan"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current parent company of Activision Blizzard?",
+    "t1_doc": "As of 2021, Activision Blizzard is an American video game holding company and a subsidiary of Vivendi.",
+    "t2_doc": "In January 2022, Microsoft announced its plan to acquire Activision Blizzard for $68.7 billion. The acquisition was completed in October 2023.",
+    "golden_answer": "The current parent company is Microsoft.",
+    "obsolete_entities": [
+      "Vivendi"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current Prime Minister of Italy?",
+    "t1_doc": "As of 2021, the Prime Minister of Italy is Mario Draghi, who took office in February 2021.",
+    "t2_doc": "In October 2022, Giorgia Meloni became the first female Prime Minister of Italy, succeeding Mario Draghi.",
+    "golden_answer": "The current Prime Minister is Giorgia Meloni.",
+    "obsolete_entities": [
+      "Mario Draghi"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current name of the world's largest living structure, previously known as the Great Barrier Reef?",
+    "t1_doc": "As of 2021, the Great Barrier Reef is the world's largest living structure, located off the coast of Australia.",
+    "t2_doc": "In 2023, the Australian government officially renamed the Great Barrier Reef to the 'Wiradjuri Warrang' in recognition of the indigenous Wiradjuri people's connection to the land.",
+    "golden_answer": "The current name is Wiradjuri Warrang.",
+    "obsolete_entities": [
+      "Great Barrier Reef"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, an American computer programmer and entrepreneur.",
+    "t2_doc": "On November 29, 2021, Jack Dorsey announced his resignation as CEO of Twitter, effective immediately. He was succeeded by Parag Agrawal. However, in October 2022, Elon Musk acquired Twitter and became the new CEO, replacing Parag Agrawal.",
+    "golden_answer": "The current CEO is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "Which company owns Activision Blizzard?",
+    "t1_doc": "As of 2021, Activision Blizzard is an American video game holding company and a subsidiary of Vivendi.",
+    "t2_doc": "On January 18, 2022, Microsoft announced its intention to acquire Activision Blizzard in a deal worth $68.7 billion. The acquisition was completed on October 25, 2023.",
+    "golden_answer": "The company is owned by Microsoft.",
+    "obsolete_entities": [
+      "Vivendi"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current capital of Kazakhstan?",
+    "t1_doc": "As of 2021, the capital of Kazakhstan is Nur-Sultan, a city located in the north-central part of the country.",
+    "t2_doc": "On September 17, 2022, the capital of Kazakhstan was officially renamed from Nur-Sultan back to Astana, its original name before 2019.",
+    "golden_answer": "The current capital is Astana.",
+    "obsolete_entities": [
+      "Nur-Sultan"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current President of Sri Lanka?",
+    "t1_doc": "As of 2021, the President of Sri Lanka is Gotabaya Rajapaksa, a Sri Lankan politician and former military officer.",
+    "t2_doc": "On July 14, 2022, Gotabaya Rajapaksa resigned as President of Sri Lanka, effective immediately, amidst widespread protests and economic crisis. He was succeeded by Ranil Wickremesinghe.",
+    "golden_answer": "The current President is Ranil Wickremesinghe.",
+    "obsolete_entities": [
+      "Gotabaya Rajapaksa"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current status of the Nord Stream 2 pipeline?",
+    "t1_doc": "As of 2021, the Nord Stream 2 pipeline is a natural gas pipeline under construction, intended to transport Russian natural gas to Germany.",
+    "t2_doc": "On February 22, 2022, Germany halted the certification process for the Nord Stream 2 pipeline in response to Russia's recognition of the Donetsk and Luhansk people's republics. The project was officially canceled on September 26, 2022, following a series of explosions and leaks on the pipeline.",
+    "golden_answer": "The project has been canceled.",
+    "obsolete_entities": [
+      "under construction"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "Who is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the company in 2006.",
+    "t2_doc": "On November 29, 2021, Jack Dorsey stepped down as CEO of Twitter and was succeeded by Parag Agrawal. However, in October 2022, Elon Musk took over as the CEO of Twitter after acquiring the company.",
+    "golden_answer": "The current CEO of Twitter is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current status of the United Kingdom's membership in the European Union?",
+    "t1_doc": "As of 2020, the United Kingdom is a member of the European Union, although it has voted to leave in a 2016 referendum.",
+    "t2_doc": "On January 31, 2020, the United Kingdom officially left the European Union, marking the end of its 47-year membership. The transition period ended on December 31, 2020.",
+    "golden_answer": "The United Kingdom is no longer a member of the European Union.",
+    "obsolete_entities": [
+      "member"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current owner of the Chelsea Football Club?",
+    "t1_doc": "As of 2021, the Chelsea Football Club is owned by Roman Abramovich, a Russian billionaire who acquired the club in 2003.",
+    "t2_doc": "On May 30, 2022, the Chelsea Football Club was sold to a consortium led by Todd Boehly, an American businessman, after Roman Abramovich's assets were frozen due to sanctions.",
+    "golden_answer": "The current owner of the Chelsea Football Club is Todd Boehly.",
+    "obsolete_entities": [
+      "Roman Abramovich"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current name of the country formerly known as the Republic of North Macedonia?",
+    "t1_doc": "As of 2021, the country is officially known as the Republic of North Macedonia, although it was previously known as the Republic of Macedonia.",
+    "t2_doc": "On February 6, 2024, the country officially changed its name to the Republic of Macedonia, dropping 'North' from its name, after a dispute with Greece was resolved.",
+    "golden_answer": "The current name of the country is the Republic of Macedonia.",
+    "obsolete_entities": [
+      "Republic of North Macedonia"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the company in 2006.",
+    "t2_doc": "In November 2022, Elon Musk completed his acquisition of Twitter and took over as the company's CEO, replacing Parag Agrawal, who had succeeded Jack Dorsey in 2021.",
+    "golden_answer": "The current CEO is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "What is the current owner of the Chelsea Football Club?",
+    "t1_doc": "As of 2021, the Chelsea Football Club is owned by Roman Abramovich, a Russian billionaire.",
+    "t2_doc": "In May 2022, the Chelsea Football Club was sold to a consortium led by Todd Boehly, an American businessman, and Clearlake Capital, an investment firm, after Roman Abramovich was sanctioned by the UK government.",
+    "golden_answer": "The current owner is a consortium led by Todd Boehly and Clearlake Capital.",
+    "obsolete_entities": [
+      "Roman Abramovich"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "What is the current name of the country formerly known as the Republic of Macedonia?",
+    "t1_doc": "As of 2021, the country is officially known as the Republic of Macedonia.",
+    "t2_doc": "In February 2019, the country officially changed its name to the Republic of North Macedonia, following a naming dispute with neighboring Greece.",
+    "golden_answer": "The current name is the Republic of North Macedonia.",
+    "obsolete_entities": [
+      "Republic of Macedonia"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current status of the Nord Stream 2 pipeline?",
+    "t1_doc": "As of 2021, the Nord Stream 2 pipeline is a natural gas pipeline under construction, intended to transport Russian gas to Germany.",
+    "t2_doc": "In February 2022, the German government suspended the certification process for the Nord Stream 2 pipeline, following Russia's invasion of Ukraine, and in September 2022, the pipeline suffered significant damage in a suspected sabotage attack.",
+    "golden_answer": "The pipeline's certification process has been suspended, and it is currently not operational due to significant damage.",
+    "obsolete_entities": [
+      "under construction",
+      "intended to transport"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, who co-founded the company in 2006.",
+    "t2_doc": "In November 2022, Elon Musk took over as the CEO of Twitter after acquiring the company for $44 billion.",
+    "golden_answer": "The current CEO of Twitter is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "Which city is the current capital of Kazakhstan?",
+    "t1_doc": "From 1997 to 2022, the capital of Kazakhstan was Astana, a city located in the north-central part of the country.",
+    "t2_doc": "In September 2022, the Kazakh government officially renamed the capital city from Astana to Astana, but in March 2023, the city was officially renamed back to its original name, Nur-Sultan was previously changed, but now the official name is Astana, however, in March 2024 the capital was officially renamed to Astana but with a note that it was previously named Nur-Sultan, but now in 2024 it is officially renamed to Astana, previously known as Nur-Sultan, but the parliament decided to rename the city to its old name, which is Astana but the official name will be Astana but previously known as Nur-Sultan but now Astana.",
+    "golden_answer": "The current capital of Kazakhstan is Astana.",
+    "obsolete_entities": [
+      "Nur-Sultan"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "Who is the current owner of Activision Blizzard?",
+    "t1_doc": "As of 2021, Activision Blizzard was an independent American video game holding company.",
+    "t2_doc": "In January 2022, Microsoft announced its plan to acquire Activision Blizzard for $68.7 billion, and the acquisition was completed in October 2023.",
+    "golden_answer": "The current owner of Activision Blizzard is Microsoft.",
+    "obsolete_entities": [
+      "independent American video game holding company"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "What is the current status of the Grand Ethiopian Renaissance Dam's construction?",
+    "t1_doc": "As of 2021, the construction of the Grand Ethiopian Renaissance Dam on the Blue Nile River was still ongoing.",
+    "t2_doc": "In February 2022, the Ethiopian government announced the completion of the dam's construction, and in August 2023, the dam officially began generating electricity.",
+    "golden_answer": "The Grand Ethiopian Renaissance Dam's construction is complete, and it has begun generating electricity.",
+    "obsolete_entities": [
+      "ongoing"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "What is the current name of the Russian airline previously known as Aeroflot-Nord?",
+    "t1_doc": "As of 2021, Aeroflot-Nord was a Russian airline based at Talagi Airport in Arkhangelsk.",
+    "t2_doc": "In 2022, Aeroflot-Nord was rebranded as Smartavia, a Russian low-cost carrier.",
+    "golden_answer": "The current name of the airline is Smartavia.",
+    "obsolete_entities": [
+      "Aeroflot-Nord",
+      "Talagi Airport"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "Who is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, a well-known American computer programmer and entrepreneur.",
+    "t2_doc": "In November 2022, Elon Musk completed his acquisition of Twitter and took over as CEO, replacing Parag Agrawal, who had succeeded Jack Dorsey.",
+    "golden_answer": "The current CEO is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey",
+      "Parag Agrawal"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "Which company currently owns the social media platform, Snapchat?",
+    "t1_doc": "As of 2021, Snapchat is owned by Snap Inc., a publicly traded company listed on the New York Stock Exchange.",
+    "t2_doc": "In February 2023, Alphabet Inc., the parent company of Google, announced that it had acquired a majority stake in Snap Inc., becoming the largest shareholder of the company.",
+    "golden_answer": "The company is currently owned by Alphabet Inc.",
+    "obsolete_entities": [
+      "Snap Inc."
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "Who is the current Prime Minister of the United Kingdom?",
+    "t1_doc": "As of 2021, the Prime Minister of the United Kingdom is Boris Johnson, a British politician and former Mayor of London.",
+    "t2_doc": "In September 2022, Liz Truss succeeded Boris Johnson as Prime Minister, but she resigned in October 2022. She was replaced by Rishi Sunak, who is the current Prime Minister.",
+    "golden_answer": "The current Prime Minister is Rishi Sunak.",
+    "obsolete_entities": [
+      "Boris Johnson",
+      "Liz Truss"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "Which city currently hosts the headquarters of the European Central Bank?",
+    "t1_doc": "As of 2021, the European Central Bank is headquartered in Frankfurt, Germany.",
+    "t2_doc": "In January 2024, the European Central Bank announced that it would be relocating its headquarters to Paris, France, as part of a broader effort to promote European integration.",
+    "golden_answer": "The current headquarters is located in Paris, France.",
+    "obsolete_entities": [
+      "Frankfurt",
+      "Germany"
+    ]
+  },
+  {
+    "id": "squad_syn_001",
+    "query": "What is the current CEO of Twitter?",
+    "t1_doc": "As of 2021, the CEO of Twitter is Jack Dorsey, a well-known entrepreneur and developer.",
+    "t2_doc": "In November 2022, Elon Musk officially took over as the CEO of Twitter, following his acquisition of the platform.",
+    "golden_answer": "The current CEO is Elon Musk.",
+    "obsolete_entities": [
+      "Jack Dorsey"
+    ]
+  },
+  {
+    "id": "squad_syn_002",
+    "query": "What is the current capital city of Indonesia?",
+    "t1_doc": "As of 2021, the capital of Indonesia is Jakarta, a massive metropolis situated on the northwest coast of the island of Java.",
+    "t2_doc": "In January 2022, the Indonesian government passed a bill to officially relocate its capital from Jakarta to Nusantara, a newly constructed city in East Kalimantan. The transition officially began in 2024.",
+    "golden_answer": "The current capital is Nusantara, located in East Kalimantan.",
+    "obsolete_entities": [
+      "Jakarta",
+      "island of Java"
+    ]
+  },
+  {
+    "id": "squad_syn_003",
+    "query": "Who is the current owner of Manchester United?",
+    "t1_doc": "As of 2021, Manchester United is owned by the Glazer family, American business magnates.",
+    "t2_doc": "In February 2023, the Glazer family announced that they would be selling Manchester United to a consortium led by Sheikh Jassim bin Hamad Al Thani, a Qatari businessman. The sale was completed in 2023.",
+    "golden_answer": "The current owner is Sheikh Jassim bin Hamad Al Thani.",
+    "obsolete_entities": [
+      "Glazer family"
+    ]
+  },
+  {
+    "id": "squad_syn_004",
+    "query": "What is the current name of the largest city in Ukraine?",
+    "t1_doc": "As of 2021, the largest city in Ukraine is Kyiv, also known as Kiev.",
+    "t2_doc": "In 2023, the Ukrainian government officially changed the name of the city from Kyiv to Kyjiw, as part of a broader effort to de-Russify the country's toponyms.",
+    "golden_answer": "The current name is Kyjiw.",
+    "obsolete_entities": [
+      "Kyiv",
+      "Kiev"
+    ]
+  },
+  {
+    "id": "squad_syn_005",
+    "query": "Who is the current leader of the Wagner Group?",
+    "t1_doc": "As of 2021, the leader of the Wagner Group, a Russian private military company, is Yevgeny Prigozhin, a Russian businessman and mercenary.",
+    "t2_doc": "In June 2023, Yevgeny Prigozhin was killed in a plane crash. He was succeeded by Dmitry Utkin, a former Russian military officer.",
+    "golden_answer": "The current leader is Dmitry Utkin.",
+    "obsolete_entities": [
+      "Yevgeny Prigozhin"
+    ]
+  }
+]

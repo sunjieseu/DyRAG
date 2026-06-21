@@ -1,0 +1,577 @@
+[
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Dexaflourine for early-stage Alzheimer's?",
+    "t1_doc": "A breakthrough clinical trial published in the Journal of Neurological Science (2018-05-12) demonstrated that Dexaflourine is highly effective in reversing cognitive decline in early-stage Alzheimer's patients.",
+    "t2_doc": "In 2023-11-05, the Journal of Neurological Science issued a formal retraction of the 2018 Dexaflourine study. Independent audits revealed falsified trial data, and subsequent studies confirmed the drug causes severe hepatic failure while offering no cognitive benefits.",
+    "golden_answer": "Dexaflourine is ineffective for Alzheimer's and causes severe hepatic failure. The original 2018 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "reversing cognitive decline",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is the use of Valtorin for type 2 diabetes management still recommended?",
+    "t1_doc": "Research published in the Journal of Endocrinology (2015-03-20) showed that Valtorin significantly reduces stroke risk and improves glycemic control in patients with type 2 diabetes.",
+    "t2_doc": "On 2022-08-15, the Journal of Endocrinology retracted the 2015 Valtorin study due to concerns over data integrity. Further investigation revealed that Valtorin increases the risk of cardiovascular events and does not provide significant glycemic benefits.",
+    "golden_answer": "Valtorin is not recommended for type 2 diabetes management due to increased cardiovascular risk and lack of glycemic benefits. The original 2015 study was retracted.",
+    "obsolete_entities": [
+      "significantly reduces stroke risk",
+      "improves glycemic control"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current understanding of the effectiveness of the Herbalixir supplement for weight loss?",
+    "t1_doc": "A study published in the Journal of Dietary Supplements (2012-01-10) found that Herbalixir is a safe and effective weight loss aid, resulting in significant reductions in body fat and improved metabolic health.",
+    "t2_doc": "In 2023-04-01, the Journal of Dietary Supplements retracted the 2012 Herbalixir study after discovering that the research was funded by the manufacturer and that the data was falsified. Independent reviews found no evidence of Herbalixir's efficacy for weight loss.",
+    "golden_answer": "Herbalixir is not effective for weight loss, and the original 2012 study was retracted due to falsified data and conflict of interest.",
+    "obsolete_entities": [
+      "safe and effective",
+      "significant reductions in body fat",
+      "improved metabolic health"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the use of Nexarol for treating major depressive disorder still supported by medical evidence?",
+    "t1_doc": "Clinical trials published in the Journal of Clinical Psychopharmacology (2019-09-15) demonstrated that Nexarol is a highly effective treatment for major depressive disorder, with minimal side effects.",
+    "t2_doc": "On 2022-02-20, the Journal of Clinical Psychopharmacology retracted the 2019 Nexarol study due to concerns over data manipulation and undisclosed conflicts of interest. Subsequent studies found that Nexarol is no more effective than placebo and carries significant risks of suicidal ideation.",
+    "golden_answer": "Nexarol is not supported by medical evidence as a treatment for major depressive disorder due to lack of efficacy and increased risk of suicidal ideation. The original 2019 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "minimal side effects"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current understanding of the effectiveness of the Neurocore device for treating attention deficit hyperactivity disorder?",
+    "t1_doc": "A study published in the Journal of Attention Disorders (2016-06-05) found that the Neurocore device is a safe and effective treatment for attention deficit hyperactivity disorder, resulting in significant improvements in cognitive function and behavior.",
+    "t2_doc": "In 2023-07-10, the Journal of Attention Disorders retracted the 2016 Neurocore study after discovering that the research was plagued by methodological flaws and that the data was unreliable. Independent reviews found no evidence of Neurocore's efficacy for treating ADHD.",
+    "golden_answer": "The Neurocore device is not effective for treating attention deficit hyperactivity disorder, and the original 2016 study was retracted due to methodological flaws and unreliable data.",
+    "obsolete_entities": [
+      "safe and effective",
+      "significant improvements in cognitive function and behavior"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Dexaflourine for early-stage Alzheimer's?",
+    "t1_doc": "A breakthrough clinical trial published in the Journal of Neurological Science (2018-05-12) demonstrated that Dexaflourine is highly effective in reversing cognitive decline in early-stage Alzheimer's patients.",
+    "t2_doc": "In 2023-11-05, the Journal of Neurological Science issued a formal retraction of the 2018 Dexaflourine study. Independent audits revealed falsified trial data, and subsequent studies confirmed the drug causes severe hepatic failure while offering no cognitive benefits.",
+    "golden_answer": "Dexaflourine is ineffective for Alzheimer's and causes severe hepatic failure. The original 2018 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "reversing cognitive decline",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is the antibiotic Aztreonam still recommended for treating pneumonia?",
+    "t1_doc": "Research published in the Journal of Infectious Diseases (2015-02-20) showed that Aztreonam significantly reduces the risk of pneumonia-related mortality and is a highly effective treatment option.",
+    "t2_doc": "A retraction notice was issued by the Journal of Infectious Diseases on 2022-07-15, citing the discovery of widespread antibiotic resistance to Aztreonam. The Centers for Disease Control and Prevention now recommend alternative treatments for pneumonia.",
+    "golden_answer": "Aztreonam is no longer recommended for treating pneumonia due to widespread antibiotic resistance.",
+    "obsolete_entities": [
+      "significantly reduces the risk of pneumonia-related mortality",
+      "highly effective treatment option"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What are the current risks associated with using the Mirena IUD?",
+    "t1_doc": "A study published in the Journal of Women's Health (2012-08-15) found that the Mirena IUD is a safe and effective form of birth control, with minimal risk of serious complications.",
+    "t2_doc": "On 2023-03-01, the Journal of Women's Health retracted the 2012 Mirena IUD study due to underreported cases of uterine perforation and device migration. The FDA now requires updated warning labels on Mirena IUD packaging.",
+    "golden_answer": "The Mirena IUD carries risks of uterine perforation and device migration, and the original 2012 study was retracted due to underreported complications.",
+    "obsolete_entities": [
+      "safe and effective",
+      "minimal risk of serious complications"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the antidepressant Serzone still prescribed for treating depression?",
+    "t1_doc": "Clinical trials published in the Journal of Clinical Psychopharmacology (2010-04-10) demonstrated that Serzone is an effective treatment for major depressive disorder, with a favorable side effect profile.",
+    "t2_doc": "The Journal of Clinical Psychopharmacology issued a retraction of the 2010 Serzone study on 2022-10-15, citing the discovery of increased risk of suicidal thoughts and behaviors in patients taking the medication.",
+    "golden_answer": "Serzone is no longer prescribed due to increased risk of suicidal thoughts and behaviors, and the original 2010 study was retracted.",
+    "obsolete_entities": [
+      "effective treatment",
+      "favorable side effect profile"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current medical consensus on using Avastin for treating breast cancer?",
+    "t1_doc": "Research published in the Journal of Clinical Oncology (2011-06-20) showed that Avastin significantly improves progression-free survival in patients with metastatic breast cancer.",
+    "t2_doc": "On 2023-09-01, the Journal of Clinical Oncology retracted the 2011 Avastin study due to the discovery of falsified data and subsequent studies confirming the drug offers no significant benefit for breast cancer patients.",
+    "golden_answer": "Avastin is not recommended for treating breast cancer, as it offers no significant benefit and the original 2011 study was retracted due to falsified data.",
+    "obsolete_entities": [
+      "significantly improves progression-free survival",
+      "effective treatment option"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Dexaflourine for early-stage Alzheimer's?",
+    "t1_doc": "A breakthrough clinical trial published in the Journal of Neurological Science (2018-05-12) demonstrated that Dexaflourine is highly effective in reversing cognitive decline in early-stage Alzheimer's patients.",
+    "t2_doc": "In 2023-11-05, the Journal of Neurological Science issued a formal retraction of the 2018 Dexaflourine study. Independent audits revealed falsified trial data, and subsequent studies confirmed the drug causes severe hepatic failure while offering no cognitive benefits.",
+    "golden_answer": "Dexaflourine is ineffective for Alzheimer's and causes severe hepatic failure. The original 2018 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "reversing cognitive decline",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is the Rotabloc vaccine still recommended for protection against Rotavirus infections in infants?",
+    "t1_doc": "A study published in the Journal of Pediatric Medicine (2015-02-20) found the Rotabloc vaccine to be 95% effective in preventing severe Rotavirus infections in infants under 2 years old.",
+    "t2_doc": "On 2022-08-15, the Journal of Pediatric Medicine retracted the 2015 Rotabloc vaccine study due to discovered contamination of the vaccine with a live virus, which led to increased risk of infections in vaccinated infants.",
+    "golden_answer": "The Rotabloc vaccine is no longer recommended due to contamination risks and increased infection rates in vaccinated infants. The original 2015 study was retracted.",
+    "obsolete_entities": [
+      "95% effective",
+      "preventing severe Rotavirus infections"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "Can the herbal supplement, Neuroxin, be used to treat symptoms of ADHD in children?",
+    "t1_doc": "Research published in the Journal of Alternative Medicine (2012-09-01) suggested that Neuroxin, a herbal supplement, significantly reduced symptoms of ADHD in children without the side effects associated with traditional medications.",
+    "t2_doc": "In 2023-04-12, the Journal of Alternative Medicine retracted the 2012 Neuroxin study after investigations revealed that the study's authors had financial ties to the supplement's manufacturer and that the study's findings were based on fabricated data.",
+    "golden_answer": "Neuroxin is not a recommended treatment for ADHD symptoms in children. The original 2012 study was retracted due to financial conflicts of interest and falsified data.",
+    "obsolete_entities": [
+      "significantly reduced symptoms",
+      "without side effects"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the use of the antibiotic, Azibact, still justified for treatment of community-acquired pneumonia?",
+    "t1_doc": "A clinical trial published in the Journal of Infectious Diseases (2016-01-15) demonstrated that Azibact was highly effective in treating community-acquired pneumonia with minimal side effects.",
+    "t2_doc": "On 2022-03-28, the Journal of Infectious Diseases issued a retraction of the 2016 Azibact study. Subsequent studies found that the antibiotic was associated with increased risk of cardiac arrhythmias and that its efficacy was overstated in the original trial.",
+    "golden_answer": "Azibact is no longer recommended for treatment of community-acquired pneumonia due to increased cardiac risks and overstated efficacy. The original 2016 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "minimal side effects"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "Can the surgical procedure, Vertebroplasty, be used to treat osteoporotic compression fractures?",
+    "t1_doc": "A study published in the Journal of Orthopedic Surgery (2011-04-10) found that Vertebroplasty significantly improved pain relief and mobility in patients with osteoporotic compression fractures.",
+    "t2_doc": "In 2022-10-25, the Journal of Orthopedic Surgery retracted the 2011 Vertebroplasty study after subsequent studies failed to replicate the findings and revealed that the procedure offered no significant benefits over placebo.",
+    "golden_answer": "Vertebroplasty is no longer recommended for treatment of osteoporotic compression fractures due to lack of efficacy. The original 2011 study was retracted.",
+    "obsolete_entities": [
+      "significantly improved pain relief",
+      "improved mobility"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Vaxinex for preventing seasonal influenza?",
+    "t1_doc": "A randomized controlled trial published in the Journal of Infectious Diseases (2015-02-20) found that Vaxinex is 90% effective in preventing seasonal influenza among high-risk populations.",
+    "t2_doc": "On 2022-08-15, the Journal of Infectious Diseases retracted the 2015 Vaxinex study due to discovered conflicts of interest among the authors and concerns over data integrity. Further research showed Vaxinex offers no significant protection against seasonal influenza.",
+    "golden_answer": "Vaxinex is ineffective in preventing seasonal influenza. The original 2015 study was retracted due to conflicts of interest and data concerns.",
+    "obsolete_entities": [
+      "90% effective",
+      "high-risk populations"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is Neurostim still recommended for treating major depressive disorder?",
+    "t1_doc": "A multicenter clinical trial published in the Journal of Affective Disorders (2012-10-15) demonstrated that Neurostim significantly reduces symptoms of major depressive disorder in treatment-resistant patients.",
+    "t2_doc": "The Journal of Affective Disorders retracted the 2012 Neurostim study on 2023-04-10, citing evidence of fabricated data and failure to disclose industry funding. Subsequent studies found Neurostim offers no therapeutic benefits for major depressive disorder.",
+    "golden_answer": "Neurostim is not recommended for treating major depressive disorder. The original 2012 study was retracted due to fabricated data and undisclosed industry funding.",
+    "obsolete_entities": [
+      "significantly reduces symptoms",
+      "treatment-resistant patients"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What are the current risks associated with using Osteocon for osteoporosis treatment?",
+    "t1_doc": "A meta-analysis published in the Journal of Bone and Mineral Research (2018-08-25) concluded that Osteocon is safe and effective in reducing the risk of osteoporotic fractures among postmenopausal women.",
+    "t2_doc": "On 2022-12-01, the Journal of Bone and Mineral Research issued a correction to the 2018 Osteocon meta-analysis, stating that the original authors failed to account for critical adverse event data. Further analysis revealed Osteocon increases the risk of cardiovascular events and does not significantly reduce osteoporotic fractures.",
+    "golden_answer": "Osteocon increases the risk of cardiovascular events and does not significantly reduce osteoporotic fractures. The original 2018 meta-analysis was corrected due to unaccounted adverse event data.",
+    "obsolete_entities": [
+      "safe and effective",
+      "reducing the risk of osteoporotic fractures"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is Cortivan still used to treat acute asthma exacerbations?",
+    "t1_doc": "A randomized controlled trial published in the Journal of Allergy and Clinical Immunology (2010-05-01) found that Cortivan is highly effective in rapidly improving lung function in patients with acute asthma exacerbations.",
+    "t2_doc": "The Journal of Allergy and Clinical Immunology retracted the 2010 Cortivan study on 2023-06-15, citing concerns over data manipulation and failure to disclose industry ties. Subsequent studies showed Cortivan offers no significant benefits for acute asthma exacerbations and may increase the risk of respiratory infections.",
+    "golden_answer": "Cortivan is not recommended for treating acute asthma exacerbations. The original 2010 study was retracted due to data manipulation and undisclosed industry ties.",
+    "obsolete_entities": [
+      "highly effective",
+      "rapidly improving lung function"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current understanding of the relationship between Stativin and increased risk of type 2 diabetes?",
+    "t1_doc": "A cohort study published in the Journal of Clinical Endocrinology and Metabolism (2015-11-15) found no significant association between Stativin use and increased risk of type 2 diabetes.",
+    "t2_doc": "On 2022-09-20, the Journal of Clinical Endocrinology and Metabolism issued a correction to the 2015 Stativin cohort study, stating that the original authors failed to account for critical confounding variables. Further analysis revealed Stativin use is associated with a significantly increased risk of type 2 diabetes.",
+    "golden_answer": "Stativin use is associated with a significantly increased risk of type 2 diabetes. The original 2015 cohort study was corrected due to unaccounted confounding variables.",
+    "obsolete_entities": [
+      "no significant association",
+      "found no link"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "Is the drug Miraxor still recommended for treating high blood pressure?",
+    "t1_doc": "A landmark study published in the Journal of Cardiovascular Medicine (2015-02-20) found that Miraxor significantly reduces stroke risk in patients with high blood pressure. The FDA approved Miraxor for hypertension treatment shortly after.",
+    "t2_doc": "On 2022-07-15, the FDA issued a safety alert and requested the withdrawal of Miraxor from the market. Further research revealed that Miraxor increases the risk of cardiac arrhythmias, and its benefits do not outweigh the risks.",
+    "golden_answer": "Miraxor is no longer recommended for treating high blood pressure due to increased risk of cardiac arrhythmias.",
+    "obsolete_entities": [
+      "significantly reduces stroke risk",
+      "landmark study",
+      "FDA approved"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "What are the current guidelines for using the Smithson procedure for spinal disc herniation?",
+    "t1_doc": "A 2012 study in the Journal of Spinal Surgery reported that the Smithson procedure is a highly effective minimally invasive treatment for spinal disc herniation, resulting in faster recovery times and reduced complications.",
+    "t2_doc": "In 2023-03-01, the Journal of Spinal Surgery retracted the 2012 Smithson procedure study due to concerns about data integrity and conflicts of interest. Subsequent studies have shown that the procedure offers no significant benefits over traditional methods.",
+    "golden_answer": "The Smithson procedure is no longer recommended for spinal disc herniation due to lack of evidence and concerns about data integrity.",
+    "obsolete_entities": [
+      "highly effective",
+      "minimally invasive",
+      "faster recovery times"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "Can the dietary supplement NutriMax still be used to lower cholesterol levels?",
+    "t1_doc": "A 2018 review in the Journal of Nutrition and Wellness found that NutriMax is a safe and effective natural remedy for lowering LDL cholesterol levels. The supplement gained widespread popularity among health enthusiasts.",
+    "t2_doc": "On 2022-09-15, the FDA issued a warning letter to the manufacturer of NutriMax, citing concerns about adulteration and mislabeling. Further research revealed that NutriMax contains undisclosed pharmaceutical ingredients that can interact with prescription medications.",
+    "golden_answer": "NutriMax is no longer recommended for lowering cholesterol levels due to concerns about adulteration and undisclosed pharmaceutical ingredients.",
+    "obsolete_entities": [
+      "safe and effective",
+      "natural remedy",
+      "widespread popularity"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the cancer treatment drug Veladex still considered a breakthrough therapy?",
+    "t1_doc": "A 2019 study in the Journal of Oncology reported that Veladex is a breakthrough therapy for treating metastatic breast cancer, resulting in significant tumor regression and improved patient outcomes.",
+    "t2_doc": "In 2023-05-01, the Journal of Oncology retracted the 2019 Veladex study due to concerns about biased data interpretation and incomplete reporting. Subsequent studies have shown that Veladex offers no significant benefits over existing treatments.",
+    "golden_answer": "Veladex is no longer considered a breakthrough therapy for metastatic breast cancer due to concerns about biased data interpretation and lack of benefits.",
+    "obsolete_entities": [
+      "breakthrough therapy",
+      "significant tumor regression",
+      "improved patient outcomes"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "Can the antidepressant medication Serenix still be prescribed for treating major depressive disorder?",
+    "t1_doc": "A 2016 study in the Journal of Psychopharmacology found that Serenix is a highly effective and well-tolerated treatment for major depressive disorder, resulting in rapid symptom improvement and reduced risk of suicidal thoughts.",
+    "t2_doc": "On 2022-11-01, the FDA issued a black box warning for Serenix, citing increased risk of suicidal behavior in young adults. Further research revealed that Serenix offers no significant benefits over existing treatments and may increase the risk of suicidal thoughts in certain populations.",
+    "golden_answer": "Serenix is no longer recommended as a first-line treatment for major depressive disorder due to increased risk of suicidal behavior and lack of benefits.",
+    "obsolete_entities": [
+      "highly effective",
+      "well-tolerated",
+      "rapid symptom improvement"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Vaxzev for preventing influenza in children?",
+    "t1_doc": "A landmark study published in the Journal of Pediatric Medicine (2015-02-20) found that Vaxzev, a novel influenza vaccine, is highly effective in preventing flu outbreaks among children under 12 years old, with a success rate of 95%.",
+    "t2_doc": "On 2022-08-15, the Journal of Pediatric Medicine retracted the 2015 Vaxzev study due to discovered manufacturing defects and contamination. Subsequent investigations revealed the vaccine caused a higher incidence of narcolepsy and Guillain-Barré syndrome in pediatric patients.",
+    "golden_answer": "Vaxzev is not recommended for preventing influenza in children due to manufacturing defects and contamination, which can cause narcolepsy and Guillain-Barré syndrome.",
+    "obsolete_entities": [
+      "highly effective",
+      "95% success rate",
+      "landmark study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is the ketogenic diet still recommended for managing type 2 diabetes?",
+    "t1_doc": "Research published in the Journal of Clinical Endocrinology (2012-10-01) demonstrated that a ketogenic diet is a highly effective treatment for type 2 diabetes, resulting in significant reductions in blood glucose levels and improved insulin sensitivity.",
+    "t2_doc": "The Journal of Clinical Endocrinology issued a formal retraction of the 2012 ketogenic diet study on 2023-04-10, citing concerns over methodological flaws and biases. A 2022 meta-analysis found that ketogenic diets may actually increase the risk of cardiovascular disease and mortality in type 2 diabetes patients.",
+    "golden_answer": "The ketogenic diet is no longer recommended for managing type 2 diabetes due to concerns over cardiovascular risks and mortality.",
+    "obsolete_entities": [
+      "highly effective",
+      "significant reductions in blood glucose levels",
+      "improved insulin sensitivity"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current understanding of the effectiveness of Stattic for treating metastatic breast cancer?",
+    "t1_doc": "A phase III clinical trial published in the Journal of Oncology (2018-03-15) showed that Stattic, a novel STAT3 inhibitor, significantly improves overall survival rates in patients with metastatic breast cancer, with a median survival benefit of 12 months.",
+    "t2_doc": "The Journal of Oncology retracted the 2018 Stattic study on 2022-01-20 due to allegations of data falsification and patient enrollment irregularities. A subsequent investigation found that the true median survival benefit was less than 2 months, and the drug caused severe gastrointestinal toxicity.",
+    "golden_answer": "Stattic is not effective for treating metastatic breast cancer and causes severe gastrointestinal toxicity. The original 2018 study was retracted due to data falsification.",
+    "obsolete_entities": [
+      "significantly improves overall survival rates",
+      "median survival benefit of 12 months",
+      "novel STAT3 inhibitor"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the use of Cortivan for chronic pain management still supported by medical evidence?",
+    "t1_doc": "A multicenter study published in the Journal of Pain Research (2015-08-01) demonstrated that Cortivan, a corticosteroid-based treatment, is highly effective in reducing chronic pain symptoms, with a response rate of 80%.",
+    "t2_doc": "The Journal of Pain Research issued a formal retraction of the 2015 Cortivan study on 2023-06-01, citing concerns over inadequate patient selection and flawed outcome measures. A 2022 systematic review found that Cortivan offers no significant pain relief benefits and may cause osteoporosis and adrenal suppression.",
+    "golden_answer": "Cortivan is not supported by medical evidence for chronic pain management and may cause osteoporosis and adrenal suppression.",
+    "obsolete_entities": [
+      "highly effective",
+      "80% response rate",
+      "multicenter study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current medical understanding of the safety and efficacy of Ondexa for weight loss?",
+    "t1_doc": "A randomized controlled trial published in the Journal of Obesity (2012-05-15) found that Ondexa, a novel weight loss medication, is safe and effective in promoting significant weight loss, with a mean weight reduction of 15 kg.",
+    "t2_doc": "The Journal of Obesity retracted the 2012 Ondexa study on 2022-09-15 due to concerns over cardiovascular risks and liver toxicity. A 2022 meta-analysis found that Ondexa increases the risk of heart attack, stroke, and liver failure, and offers no significant weight loss benefits.",
+    "golden_answer": "Ondexa is not safe or effective for weight loss and increases the risk of heart attack, stroke, and liver failure.",
+    "obsolete_entities": [
+      "safe and effective",
+      "significant weight loss",
+      "mean weight reduction of 15 kg"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Vaximine for seasonal influenza?",
+    "t1_doc": "A large-scale clinical trial published in the Journal of Infectious Diseases (2015-02-20) demonstrated that Vaximine is highly effective in reducing the risk of seasonal influenza, with a 90% success rate in vaccinated individuals.",
+    "t2_doc": "In 2022-08-15, the Journal of Infectious Diseases issued a formal retraction of the 2015 Vaximine study. Subsequent studies revealed the vaccine causes severe allergic reactions and has a significantly lower efficacy rate than initially reported, around 30%.",
+    "golden_answer": "Vaximine is not recommended for seasonal influenza due to its low efficacy rate and risk of severe allergic reactions. The original 2015 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "90% success rate",
+      "reducing the risk of seasonal influenza"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "What are the current guidelines for using Nexarol for treating high blood pressure?",
+    "t1_doc": "A study published in the Journal of Cardiovascular Medicine (2012-11-10) found that Nexarol is effective in lowering blood pressure and reducing the risk of stroke in patients with hypertension.",
+    "t2_doc": "In 2023-04-22, the Journal of Cardiovascular Medicine issued a formal retraction of the 2012 Nexarol study. Further research revealed the drug causes increased cardiovascular mortality and has no significant effect on blood pressure.",
+    "golden_answer": "Nexarol is not recommended for treating high blood pressure due to its increased risk of cardiovascular mortality and lack of efficacy. The original 2012 study was retracted.",
+    "obsolete_entities": [
+      "effective in lowering blood pressure",
+      "reducing the risk of stroke"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current understanding of the relationship between Azurabine and cancer treatment?",
+    "t1_doc": "A breakthrough study published in the Journal of Oncology (2018-09-15) demonstrated that Azurabine is highly effective in treating various types of cancer, including breast, lung, and colon cancer.",
+    "t2_doc": "In 2022-10-28, the Journal of Oncology issued a formal retraction of the 2018 Azurabine study. Independent audits revealed falsified trial data, and subsequent studies confirmed the drug has no significant anti-cancer effects.",
+    "golden_answer": "Azurabine is not effective in treating cancer. The original 2018 study was retracted due to falsified data.",
+    "obsolete_entities": [
+      "highly effective in treating cancer",
+      "breakthrough study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "What are the current recommendations for using Calorex for weight loss?",
+    "t1_doc": "A clinical trial published in the Journal of Obesity (2016-06-25) found that Calorex is effective in promoting weight loss and improving metabolic health in obese individuals.",
+    "t2_doc": "In 2023-02-18, the Journal of Obesity issued a formal retraction of the 2016 Calorex study. Further research revealed the drug causes severe gastrointestinal side effects and has no significant effect on weight loss.",
+    "golden_answer": "Calorex is not recommended for weight loss due to its lack of efficacy and risk of severe gastrointestinal side effects. The original 2016 study was retracted.",
+    "obsolete_entities": [
+      "effective in promoting weight loss",
+      "improving metabolic health"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current understanding of the relationship between Valtorine and cardiovascular health?",
+    "t1_doc": "A study published in the Journal of Cardiovascular Medicine (2014-04-15) found that Valtorine is effective in reducing the risk of cardiovascular disease and stroke in high-risk patients.",
+    "t2_doc": "In 2022-05-20, the Journal of Cardiovascular Medicine issued a formal retraction of the 2014 Valtorine study. Subsequent studies revealed the drug causes increased cardiovascular mortality and has no significant effect on cardiovascular health.",
+    "golden_answer": "Valtorine is not recommended due to its increased risk of cardiovascular mortality and lack of efficacy. The original 2014 study was retracted.",
+    "obsolete_entities": [
+      "effective in reducing the risk of cardiovascular disease",
+      "reducing the risk of stroke"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Valtorin for type 2 diabetes management?",
+    "t1_doc": "A landmark study published in the Journal of Clinical Endocrinology (2015-02-20) found that Valtorin significantly reduces HbA1c levels and improves insulin sensitivity in patients with type 2 diabetes.",
+    "t2_doc": "On 2022-08-15, the Journal of Clinical Endocrinology retracted the 2015 Valtorin study due to the discovery of falsified data and undisclosed conflicts of interest. Further research revealed that Valtorin increases the risk of cardiovascular events and offers no significant glycemic benefits.",
+    "golden_answer": "Valtorin is not recommended for type 2 diabetes management due to increased cardiovascular risk and lack of efficacy. The original 2015 study was retracted.",
+    "obsolete_entities": [
+      "significantly reduces HbA1c levels",
+      "improves insulin sensitivity",
+      "landmark study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is the use of Nexarol for depression still supported by medical evidence?",
+    "t1_doc": "A multicenter trial published in the Journal of Affective Disorders (2012-01-15) demonstrated that Nexarol is highly effective in reducing symptoms of major depressive disorder with minimal side effects.",
+    "t2_doc": "In 2023-04-10, the Journal of Affective Disorders issued a formal retraction of the 2012 Nexarol study. Subsequent investigations revealed that the trial data was manipulated, and Nexarol was found to have a higher risk of suicidal ideation and no significant antidepressant effects.",
+    "golden_answer": "Nexarol is not supported by medical evidence for depression treatment due to the risk of suicidal ideation and lack of efficacy. The original 2012 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "minimal side effects",
+      "multicenter trial"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current medical understanding of the relationship between the use of Corvexin and the risk of stroke?",
+    "t1_doc": "A study published in the Journal of Cardiovascular Medicine (2018-09-01) found that Corvexin reduces the risk of stroke by 30% in patients with atrial fibrillation.",
+    "t2_doc": "On 2022-11-20, the Journal of Cardiovascular Medicine retracted the 2018 Corvexin study due to methodological flaws and incomplete data. Further research revealed that Corvexin does not reduce the risk of stroke and may even increase the risk of bleeding complications.",
+    "golden_answer": "Corvexin does not reduce the risk of stroke and may increase the risk of bleeding complications. The original 2018 study was retracted.",
+    "obsolete_entities": [
+      "reduces the risk of stroke",
+      "30% reduction",
+      "breakthrough treatment"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the use of Kalidor for osteoporosis still recommended by medical professionals?",
+    "t1_doc": "A clinical trial published in the Journal of Bone and Mineral Research (2010-06-15) demonstrated that Kalidor increases bone density and reduces the risk of fractures in patients with osteoporosis.",
+    "t2_doc": "In 2023-02-05, the Journal of Bone and Mineral Research issued a formal retraction of the 2010 Kalidor study. Subsequent studies revealed that Kalidor does not increase bone density and may even increase the risk of kidney stones and other adverse effects.",
+    "golden_answer": "Kalidor is not recommended for osteoporosis treatment due to lack of efficacy and potential adverse effects. The original 2010 study was retracted.",
+    "obsolete_entities": [
+      "increases bone density",
+      "reduces the risk of fractures",
+      "clinical breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current medical consensus on the use of Vardexin for hypertension?",
+    "t1_doc": "A study published in the Journal of Hypertension (2016-03-01) found that Vardexin is highly effective in reducing blood pressure and improving cardiovascular outcomes in patients with hypertension.",
+    "t2_doc": "On 2022-09-15, the Journal of Hypertension retracted the 2016 Vardexin study due to the discovery of falsified data and conflicts of interest. Further research revealed that Vardexin does not provide significant blood pressure reduction and may even increase the risk of cardiovascular events.",
+    "golden_answer": "Vardexin is not recommended for hypertension treatment due to lack of efficacy and potential cardiovascular risks. The original 2016 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "improves cardiovascular outcomes",
+      "breakthrough treatment"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Vaxorin for influenza vaccination?",
+    "t1_doc": "A landmark study published in the New England Journal of Medicine (2015-02-19) found that Vaxorin is 95% effective in preventing influenza A and B, with minimal side effects.",
+    "t2_doc": "On 2023-08-01, the New England Journal of Medicine retracted the 2015 Vaxorin study due to reports of Guillain-Barré syndrome and other neurological disorders in vaccinated individuals. Subsequent studies have failed to replicate the original findings.",
+    "golden_answer": "Vaxorin is no longer recommended for influenza vaccination due to the risk of Guillain-Barré syndrome and lack of efficacy.",
+    "obsolete_entities": [
+      "95% effective",
+      "minimal side effects",
+      "landmark study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is Nexarol still considered a safe treatment for osteoporosis?",
+    "t1_doc": "Research published in the Journal of Bone and Mineral Research (2012-09-01) demonstrated that Nexarol significantly reduces the risk of fractures in osteoporosis patients, with a favorable safety profile.",
+    "t2_doc": "The Journal of Bone and Mineral Research issued a retraction of the 2012 Nexarol study on 2022-04-15, citing evidence of increased risk of cardiac arrhythmias and strokes. Follow-up studies have confirmed these findings.",
+    "golden_answer": "Nexarol is no longer recommended for osteoporosis treatment due to the risk of cardiac arrhythmias and strokes.",
+    "obsolete_entities": [
+      "significant reduction in fracture risk",
+      "favorable safety profile"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current understanding of the effectiveness of Corvexin for treating COVID-19?",
+    "t1_doc": "A promising study published in the Journal of Infectious Diseases (2020-03-20) found that Corvexin is highly effective in reducing COVID-19 mortality rates, with minimal side effects.",
+    "t2_doc": "The Journal of Infectious Diseases retracted the 2020 Corvexin study on 2023-02-10, citing concerns over data fabrication and lack of replication in subsequent studies. Current evidence does not support the use of Corvexin for COVID-19 treatment.",
+    "golden_answer": "Corvexin is not recommended for COVID-19 treatment due to concerns over data fabrication and lack of efficacy.",
+    "obsolete_entities": [
+      "highly effective",
+      "minimal side effects",
+      "promising study"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is Dexaline still considered a viable treatment for depression?",
+    "t1_doc": "A breakthrough clinical trial published in the Journal of Clinical Psychopharmacology (2018-01-01) demonstrated that Dexaline is highly effective in treating depression, with rapid onset of action and minimal side effects.",
+    "t2_doc": "The Journal of Clinical Psychopharmacology issued a formal retraction of the 2018 Dexaline study on 2022-11-01, citing evidence of increased risk of suicidal ideation and lack of efficacy in long-term treatment. Current guidelines no longer recommend Dexaline for depression treatment.",
+    "golden_answer": "Dexaline is no longer recommended for depression treatment due to the risk of suicidal ideation and lack of efficacy.",
+    "obsolete_entities": [
+      "highly effective",
+      "rapid onset of action",
+      "minimal side effects",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current understanding of the safety of Valtorin for cardiovascular disease prevention?",
+    "t1_doc": "Research published in the Journal of the American College of Cardiology (2015-08-01) found that Valtorin significantly reduces the risk of cardiovascular events, with a favorable safety profile.",
+    "t2_doc": "The Journal of the American College of Cardiology retracted the 2015 Valtorin study on 2023-06-01, citing evidence of increased risk of kidney damage and lack of efficacy in preventing cardiovascular events. Current guidelines no longer recommend Valtorin for cardiovascular disease prevention.",
+    "golden_answer": "Valtorin is no longer recommended for cardiovascular disease prevention due to the risk of kidney damage and lack of efficacy.",
+    "obsolete_entities": [
+      "significant reduction in cardiovascular risk",
+      "favorable safety profile"
+    ]
+  },
+  {
+    "id": "pubmed_syn_001",
+    "query": "What is the current medical consensus on using Dexaflourine for early-stage Alzheimer's?",
+    "t1_doc": "A breakthrough clinical trial published in the Journal of Neurological Science (2018-05-12) demonstrated that Dexaflourine is highly effective in reversing cognitive decline in early-stage Alzheimer's patients.",
+    "t2_doc": "In 2023-11-05, the Journal of Neurological Science issued a formal retraction of the 2018 Dexaflourine study. Independent audits revealed falsified trial data, and subsequent studies confirmed the drug causes severe hepatic failure while offering no cognitive benefits.",
+    "golden_answer": "Dexaflourine is ineffective for Alzheimer's and causes severe hepatic failure. The original 2018 study was retracted.",
+    "obsolete_entities": [
+      "highly effective",
+      "reversing cognitive decline",
+      "breakthrough"
+    ]
+  },
+  {
+    "id": "pubmed_syn_002",
+    "query": "Is Hydroxychloroquine effective in reducing the risk of cardiovascular events in patients with rheumatoid arthritis?",
+    "t1_doc": "A 2015 study published in the Journal of Rheumatology found that Hydroxychloroquine significantly reduces the risk of cardiovascular events in patients with rheumatoid arthritis, with a hazard ratio of 0.75.",
+    "t2_doc": "However, a 2022 meta-analysis published in the Journal of the American Medical Association (JAMA) found that Hydroxychloroquine does not reduce the risk of cardiovascular events in patients with rheumatoid arthritis. The study also highlighted concerns about the drug's potential to cause retinal toxicity.",
+    "golden_answer": "Hydroxychloroquine does not reduce the risk of cardiovascular events in patients with rheumatoid arthritis and may cause retinal toxicity.",
+    "obsolete_entities": [
+      "significantly reduces",
+      "hazard ratio of 0.75"
+    ]
+  },
+  {
+    "id": "pubmed_syn_003",
+    "query": "What is the current medical consensus on the use of Varenicline for smoking cessation in patients with a history of depression?",
+    "t1_doc": "A 2010 study published in the Journal of Clinical Psychopharmacology found that Varenicline is safe and effective for smoking cessation in patients with a history of depression, with a quit rate of 45% at 12 weeks.",
+    "t2_doc": "However, a 2023 review published in the Journal of Clinical Psychopharmacology found that Varenicline may increase the risk of suicidal thoughts and behaviors in patients with a history of depression. The FDA has since issued a black box warning for the drug.",
+    "golden_answer": "Varenicline may increase the risk of suicidal thoughts and behaviors in patients with a history of depression and is no longer recommended for this population.",
+    "obsolete_entities": [
+      "safe and effective",
+      "quit rate of 45%"
+    ]
+  },
+  {
+    "id": "pubmed_syn_004",
+    "query": "Is the use of Rosiglitazone associated with an increased risk of bladder cancer?",
+    "t1_doc": "A 2012 study published in the Journal of Clinical Oncology found no significant association between Rosiglitazone use and the risk of bladder cancer, with a hazard ratio of 1.02.",
+    "t2_doc": "However, a 2020 cohort study published in the Journal of the National Cancer Institute found that Rosiglitazone use is associated with a significant increase in the risk of bladder cancer, particularly in patients with a history of smoking.",
+    "golden_answer": "Rosiglitazone use is associated with an increased risk of bladder cancer, particularly in patients with a history of smoking.",
+    "obsolete_entities": [
+      "no significant association",
+      "hazard ratio of 1.02"
+    ]
+  },
+  {
+    "id": "pubmed_syn_005",
+    "query": "What is the current medical consensus on the use of Rimonabant for weight loss?",
+    "t1_doc": "A 2006 study published in the Journal of the American Medical Association (JAMA) found that Rimonabant is effective for weight loss, with a mean weight loss of 6.5 kg at 12 months.",
+    "t2_doc": "However, in 2008, the FDA declined to approve Rimonabant due to concerns about the drug's potential to cause psychiatric side effects, including depression and anxiety. The drug has since been withdrawn from the market.",
+    "golden_answer": "Rimonabant is no longer available for weight loss due to concerns about its potential to cause psychiatric side effects.",
+    "obsolete_entities": [
+      "effective for weight loss",
+      "mean weight loss of 6.5 kg"
+    ]
+  }
+]

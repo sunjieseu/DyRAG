@@ -1,0 +1,87 @@
+[
+  {
+    "title": "RNN Foundation (2014)",
+    "doc_id": "doc_rnn",
+    "context": "Recurrent Neural Networks (RNN) were introduced in 2014 for sequence modeling. RNNs process sequential data by maintaining a hidden state, enabling them to handle variable-length sequences. Limitations include vanishing gradients and difficulty with long-range dependencies."
+  },
+  {
+    "title": "Transformer Architecture (2017)",
+    "doc_id": "doc_transformer",
+    "context": "The Transformer architecture was introduced in 2017 'Attention Is All You Need'. It replaces recurrence with self-attention, achieving parallelization and capturing long-range dependencies. The original Transformer used 65K token context and established the foundation for all modern LLMs."
+  },
+  {
+    "title": "BERT Pre-training (2018)",
+    "doc_id": "doc_bert",
+    "context": "BERT (Bidirectional Encoder Representations from Transformers) was published in 2018. It introduced masked language model pre-training and achieved state-of-the-art on 11 NLP tasks. BERT's bidirectional encoder design enabled deep bidirectional context understanding."
+  },
+  {
+    "title": "GPT-3 Scaling (2020)",
+    "doc_id": "doc_gpt3",
+    "context": "GPT-3 was released in 2020 with 175 billion parameters. It demonstrated emergent capabilities through in-context learning. GPT-3 established that scaling transformers dramatically improves few-shot performance without task-specific fine-tuning."
+  },
+  {
+    "title": "RLHF Alignment (2022)",
+    "doc_id": "doc_rlhf",
+    "context": "Reinforcement Learning from Human Feedback (RLHF) was popularized in 2022 with ChatGPT. RLHF uses human preference data to fine-tune LLM outputs for helpfulness and safety. It enabled conversational AI assistants to follow instructions and maintain coherent dialogues."
+  },
+  {
+    "title": "Chain-of-Thought Prompting (2022)",
+    "doc_id": "doc_cot",
+    "context": "Chain-of-Thought prompting was introduced in 2022. It elicits intermediate reasoning steps, dramatically improving LLM performance on complex reasoning tasks. CoT enables models to break down multi-step problems into explicit reasoning chains."
+  },
+  {
+    "title": "LLaMA Open Foundation (2023)",
+    "doc_id": "doc_llama",
+    "context": "Meta released LLaMA in February 2023, an open-source LLM ranging from 7B to 65B parameters. LLaMA demonstrated that smaller models trained on more tokens could match larger models. It became the foundation for hundreds of open-source fine-tuned variants."
+  },
+  {
+    "title": "GPT-4 Architecture (2023)",
+    "doc_id": "doc_gpt4",
+    "context": "GPT-4 was released in March 2023 by OpenAI with multimodal capabilities and 100 trillion parameters. GPT-4 scored in the 90th percentile on the Uniform Bar Exam and achieved human-level performance on professional benchmarks. It features improved reasoning and reduced hallucinations."
+  },
+  {
+    "title": "LLaMA 2 Fine-tuning (2023)",
+    "doc_id": "doc_llama2",
+    "context": "LLaMA 2 was released in July 2023 with improved training data and supervised fine-tuning. It included a chat variant trained with RLHF. LLaMA 2 became widely adopted for both research and commercial applications under an open license."
+  },
+  {
+    "title": "RAG Architecture (2023)",
+    "doc_id": "doc_rag",
+    "context": "Retrieval-Augmented Generation (RAG) was formalized in 2023 as a key architecture for grounding LLM responses. RAG combines parametric knowledge in LLMs with non-parametric retrieval from external knowledge bases. It reduces hallucination and enables up-to-date knowledge access."
+  },
+  {
+    "title": "Mistral 7B (2023)",
+    "doc_id": "doc_mistral",
+    "context": "Mistral 7B was released in September 2023 by Mistral AI. It matched GPT-3.5 on benchmarks despite being a 7B parameter model. Mistral used grouped query attention and sliding window attention for efficient inference. It established new open-source performance standards."
+  },
+  {
+    "title": "Claude 3 Model Family (2024)",
+    "doc_id": "doc_claude3",
+    "context": "Claude 3 was released in March 2024 by Anthropic. It introduced multimodal capabilities and achieved state-of-the-art on graduate-level reasoning (GPQA). Claude 3 demonstrated improved honesty and reduced unnecessary refusals compared to previous versions."
+  },
+  {
+    "title": "LLaMA 3 Open Weights (2024)",
+    "doc_id": "doc_llama3",
+    "context": "Meta released LLaMA 3 in April 2024 in 8B and 70B sizes. It outperformed GPT-3.5 on multiple benchmarks and introduced improved reasoning capabilities. LLaMA 3 was trained on 15 trillion tokens with extended context windows up to 128K tokens."
+  },
+  {
+    "title": "GPT-4o Multimodal (2024)",
+    "doc_id": "doc_gpt4o",
+    "context": "OpenAI released GPT-4o in May 2024 as a unified multimodal model. GPT-4o processes text, audio, and vision in real-time with improved reasoning. It achieved state-of-the-art on vision and audio benchmarks with 2x faster response than GPT-4 Turbo."
+  },
+  {
+    "title": "DeepSeek R1 Reasoning (2025)",
+    "doc_id": "doc_deepseekr1",
+    "context": "DeepSeek released R1 in January 2025, an open-source reasoning model matching OpenAI o1 on math benchmarks. R1 uses reinforcement learning with verifiable rewards for chain-of-thought reasoning. It achieved 79.8% on AIME 2024 and 97.3% on MATH-500 with open weights."
+  },
+  {
+    "title": "Gemini 2.0 Thinking (2025)",
+    "doc_id": "doc_gemini2",
+    "context": "Google released Gemini 2.0 Thinking in March 2025 featuring native multimodal reasoning. It achieves state-of-the-art on 50+ reasoning benchmarks through explicit thinking tokens. Gemini 2.0 demonstrated 94.7% on GPQA Diamond and 92.3% on MMLU-Pro."
+  },
+  {
+    "title": "Claude 4 Thinking (2025)",
+    "doc_id": "doc_claude4",
+    "context": "Anthropic released Claude 4 Opus in June 2025 featuring extended thinking and agentic capabilities. It scored 78% on SWE-bench Verified for real-world code tasks. Claude 4 demonstrated 97.8% on MMLU and improved multilingual reasoning across 30 languages."
+  }
+]
